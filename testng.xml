@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+  <listeners>
+    <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+</listeners>
+    <classes>
+      <class name="TestCase.NestleTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]">
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="TestCase.NestleTest">
+        <methods>
+          <include name="BrandPage"/>
+          <include name="testAnnualReviewPDFLink"/>
+          <include name="NutritionPageNavigationTest"/>
+          <include name="testSignupForm"/>
+          <include name="MediaPageNavigationTest"/>
+          <include name="testNextArrowMovesSlide"/>
+          <include name="testPrevArrowMovesSlideBack"/>
+          <include name="testIranSelectionOpensInNewTab"/>
+          <include name="testNavigationToBrandsAndBack"/>
+          <include name="verifyBrandImpactTabUpdatesContent"/>
+          <include name="testClickFindOutMoreAndVerifyNavigation"/>
+          <include name="testLinkedInSocialIcon"/>
+          <include name="testLoadMoreButton"/>
+          <include name="testNutritionPDFDownload"/>
+          <include name="setUp"/>
+          <include name="testRegionDropdownOpens"/>
+          <include name="testReturnToHomePageFromIranTab"/>
+          <include name="setUpPage"/>
+          <include name="testDarkAndLightModeToggle"/>
+          <include name="testBarclaysConferenceNavigation"/>
+          <include name="tearDown"/>
+          <include name="testLogoClickRedirectsToHomepage"/>
+          <include name="verifyVideoLaunchAndClose"/>
+          <include name="testLatestNewsFlow"/>
+          <include name="testSearchWithKeywordMaggi"/>
+          <include name="testContactFormFillingViaHomepage"/>
+          <include name="InvestersPageNavigationTest"/>
+          <include name="BrandPageScrollTest"/>
+          <include name="testSocialShareLinks"/>
+          <include name="testAskNestleFAQSearch"/>
+        </methods>
+      </class> <!-- TestCase.NestleTest -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
